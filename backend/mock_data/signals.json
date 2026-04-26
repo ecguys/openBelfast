@@ -1,0 +1,172 @@
+{
+  "BT1 1AA": [
+    {
+      "type": "planning",
+      "icon": "🏗️",
+      "title": "New commercial development approved",
+      "detail": "Mixed-use development on Royal Avenue approved Jan 2026. 40 retail units and 120 apartments.",
+      "impact": "positive",
+      "date": "2026-01-15"
+    },
+    {
+      "type": "transport",
+      "icon": "🚌",
+      "title": "Bus route improvement confirmed",
+      "detail": "Route 2A frequency doubled from March 2026 — buses every 8 minutes during peak hours.",
+      "impact": "positive",
+      "date": "2026-02-01"
+    },
+    {
+      "type": "business",
+      "icon": "🏪",
+      "title": "3 new businesses registered",
+      "detail": "Two cafes and a tech startup registered in this postcode Q1 2026, signalling economic confidence.",
+      "impact": "positive",
+      "date": "2026-01-20"
+    },
+    {
+      "type": "concern",
+      "icon": "⚠️",
+      "title": "GP surgery wait times rising",
+      "detail": "Average wait now 18 days, up from 12 days in Q4 2025. Capacity review scheduled for April.",
+      "impact": "negative",
+      "date": "2026-02-10"
+    }
+  ],
+  "BT9 5EW": [
+    {
+      "type": "planning",
+      "icon": "🏗️",
+      "title": "Botanic Gardens footpath restored",
+      "detail": "£180k resurfacing project completed Feb 2026. Improves access and winter safety.",
+      "impact": "positive",
+      "date": "2026-02-05"
+    },
+    {
+      "type": "business",
+      "icon": "🏪",
+      "title": "Independent bookshop opens on Stranmillis Road",
+      "detail": "New independent retailer opens, adding to the area's strong hospitality and culture offering.",
+      "impact": "positive",
+      "date": "2026-01-28"
+    },
+    {
+      "type": "transport",
+      "icon": "🚲",
+      "title": "Cycling lane extended to Queen's University",
+      "detail": "1.2km protected lane added along Malone Road, connecting Stranmillis to the university campus.",
+      "impact": "positive",
+      "date": "2026-02-14"
+    },
+    {
+      "type": "concern",
+      "icon": "⚠️",
+      "title": "Parking restrictions tightened",
+      "detail": "New CPZ introduced on 6 residential streets from March 2026. Residents report frustration.",
+      "impact": "negative",
+      "date": "2026-02-20"
+    }
+  ],
+  "BT14 6NR": [
+    {
+      "type": "concern",
+      "icon": "⚠️",
+      "title": "Community centre funding cut",
+      "detail": "Ardoyne Community Centre loses £45k annual grant from April 2026. Services may be reduced.",
+      "impact": "negative",
+      "date": "2026-01-30"
+    },
+    {
+      "type": "concern",
+      "icon": "⚠️",
+      "title": "Increased antisocial behaviour reported",
+      "detail": "PSNI report a 14% rise in antisocial behaviour incidents in Q4 2025 compared to prior year.",
+      "impact": "negative",
+      "date": "2026-02-08"
+    },
+    {
+      "type": "planning",
+      "icon": "🏗️",
+      "title": "Social housing regeneration bid submitted",
+      "detail": "Belfast City Council submitted a £2.1m bid for social housing regeneration on Cliftonville Road.",
+      "impact": "positive",
+      "date": "2026-02-18"
+    },
+    {
+      "type": "transport",
+      "icon": "🚌",
+      "title": "Night bus extended to Antrim Road",
+      "detail": "Translink extends Metro Night Service to Antrim Road from February 2026, improving late-night access.",
+      "impact": "positive",
+      "date": "2026-02-01"
+    }
+  ],
+  "BT4 3LJ": [
+    {
+      "type": "planning",
+      "icon": "🏗️",
+      "title": "Connswater regeneration phase 2 begins",
+      "detail": "Second phase of the Connswater Community Greenway extension starts Q1 2026, adding 3km of paths.",
+      "impact": "positive",
+      "date": "2026-01-22"
+    },
+    {
+      "type": "business",
+      "icon": "🏪",
+      "title": "New GP surgery opening confirmed",
+      "detail": "Additional GP practice confirmed for Newtownards Road, reducing pressure on existing services.",
+      "impact": "positive",
+      "date": "2026-02-12"
+    },
+    {
+      "type": "concern",
+      "icon": "⚠️",
+      "title": "Flooding risk assessment triggered",
+      "detail": "Parts of BT4 added to DfI high flood-risk register following January 2026 weather events.",
+      "impact": "negative",
+      "date": "2026-01-18"
+    },
+    {
+      "type": "transport",
+      "icon": "🚌",
+      "title": "Bus reliability improvement scheme",
+      "detail": "Translink targeting 82% reliability on Newtownards Road corridor by Q2 2026, up from 72%.",
+      "impact": "positive",
+      "date": "2026-02-03"
+    }
+  ],
+  "BT12 6AH": [
+    {
+      "type": "planning",
+      "icon": "🏗️",
+      "title": "Falls Road health centre expansion approved",
+      "detail": "Planning permission granted for a 600m² extension to Falls Road Health Centre. Completion 2027.",
+      "impact": "positive",
+      "date": "2026-01-25"
+    },
+    {
+      "type": "transport",
+      "icon": "🚌",
+      "title": "Springfield Road bus frequency increased",
+      "detail": "Route 10 now runs every 10 minutes Monday–Saturday, reducing commute times for residents.",
+      "impact": "positive",
+      "date": "2026-02-07"
+    },
+    {
+      "type": "business",
+      "icon": "🏪",
+      "title": "Local market relaunched at Falls Park",
+      "detail": "Community market returns every Saturday from March 2026. 18 local traders confirmed.",
+      "impact": "positive",
+      "date": "2026-02-16"
+    },
+    {
+      "type": "concern",
+      "icon": "⚠️",
+      "title": "School places shortage flagged",
+      "detail": "EA flags primary school places under pressure in BT12. A new school build may be required by 2028.",
+      "impact": "negative",
+      "date": "2026-02-09"
+    }
+  ]
+}

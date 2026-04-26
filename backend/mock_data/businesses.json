@@ -1,0 +1,27 @@
+{
+  "BT1 1AA": {
+    "salon": 2,
+    "cafe": 8,
+    "gym": 1
+  },
+  "BT9 5EW": {
+    "salon": 3,
+    "cafe": 4,
+    "gym": 2
+  },
+  "BT14 6NR": {
+    "salon": 1,
+    "cafe": 2,
+    "gym": 0
+  },
+  "BT4 3LJ": {
+    "salon": 2,
+    "cafe": 3,
+    "gym": 1
+  },
+  "BT12 6AH": {
+    "salon": 4,
+    "cafe": 5,
+    "gym": 1
+  }
+}

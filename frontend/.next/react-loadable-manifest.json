@@ -1,0 +1,23 @@
+{
+  "components\\InvestmentMap.tsx -> ./InvestmentMapClient": {
+    "id": "components\\InvestmentMap.tsx -> ./InvestmentMapClient",
+    "files": [
+      "static/css/_app-pages-browser_components_InvestmentMapClient_tsx.css",
+      "static/chunks/_app-pages-browser_components_InvestmentMapClient_tsx.js"
+    ]
+  },
+  "components\\MapView.tsx -> ./MapViewClient": {
+    "id": "components\\MapView.tsx -> ./MapViewClient",
+    "files": [
+      "static/css/_app-pages-browser_components_MapViewClient_tsx.css",
+      "static/chunks/_app-pages-browser_components_MapViewClient_tsx.js"
+    ]
+  },
+  "components\\MapViewHeatmap.tsx -> ./MapViewHeatmapClient": {
+    "id": "components\\MapViewHeatmap.tsx -> ./MapViewHeatmapClient",
+    "files": [
+      "static/css/_app-pages-browser_components_MapViewHeatmapClient_tsx.css",
+      "static/chunks/_app-pages-browser_components_MapViewHeatmapClient_tsx.js"
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "BT1 1AA": {
+    "nhs_services": ["Royal Victoria Hospital", "City Centre GP Practice", "Belfast City Hospital"],
+    "transport": ["Metro Bus Hub", "Europa Bus Centre", "Laganside Bus Centre", "Great Victoria St Stop", "City Hall Stop", "Donegall Square Stop", "Castle Place Stop"],
+    "community": ["Belfast Central Library", "City Hall", "Victoria Square", "St George's Market"]
+  },
+  "BT9 5EW": {
+    "nhs_services": ["Stranmillis Health Centre", "Malone Road Pharmacy"],
+    "transport": ["Stranmillis Road Stop", "Botanic Station", "University Road Stop", "Lisburn Road Stop"],
+    "community": ["Stranmillis Community Centre", "Queen's University", "Botanic Gardens"]
+  },
+  "BT14 6NR": {
+    "nhs_services": ["North Belfast GP Practice"],
+    "transport": ["Antrim Road Stop", "Carlisle Circus", "Crumlin Road Stop", "Cliftonville Road Stop", "North Queen Street Stop"],
+    "community": ["Ardoyne Community Centre"]
+  },
+  "BT4 3LJ": {
+    "nhs_services": ["East Belfast GP", "Connswater Pharmacy"],
+    "transport": ["Newtownards Road Stop", "Connswater Stop", "Albertbridge Road Stop"],
+    "community": ["East Belfast Community Centre", "Connswater Shopping Centre", "Bloomfield Shopping Centre"]
+  },
+  "BT12 6AH": {
+    "nhs_services": ["Falls Road Health Centre", "St Luke's Hospital"],
+    "transport": ["Falls Road Stop", "Springfield Road Stop", "Donegall Road Stop", "Grosvenor Road Stop", "Kennedy Way Stop", "Broadway Stop"],
+    "community": ["Falls Community Centre", "Rock Bar Community Hub", "Falls Park"]
+  }
+}
